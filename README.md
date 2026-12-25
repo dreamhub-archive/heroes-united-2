@@ -20,7 +20,7 @@ There is a cash-points system, so parts of it were paid for.
 | **Contents** | 78 source files · 1 map · 234 icon sheets · 65 sounds |
 
 **Browse it with sprite previews and in-page file viewing:**
-https://archive.atomixentertainment.org/heroes-united-2
+https://atomixentertainment.org/heroes-united-2
 
 > **2 chat log files held back.** This project was archived with
 > its server's own player conversation logs. Those are other people's
